@@ -1,0 +1,57 @@
+.banner {
+  position: relative;
+  width: 100%;
+  max-width: 1200px; /*Giảm kích thước ngang, tùy chỉnh */
+  background-color: #000;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  padding: 30px 40px;
+  height: 340px;
+  margin: 0 auto; /* Giúp căn giữa banner */
+}
+
+
+/* Hình ảnh bên trái */
+.banner img {
+  flex: 0 0 55%; /* Ảnh chiếm 45% chiều ngang */
+  max-height: 110%;
+  width: 55%;
+  object-fit: cover; /* ảnh lấp đầy khung mà không bị bóp méo */
+  border-radius: 12px;
+  transition: transform 0.3s ease-in-out;
+  height: 1200px;
+}
+
+.banner img:hover {
+  transform: scale(1.03);
+}
+
+/* Phần chữ bên phải */
+.banner-content {
+  flex: 1;
+  margin-left: 50px;
+  color: #fff;
+  z-index: 2;
+  text-align: left;
+}
+
+.banner-content h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.banner-content p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #ddd;
+  max-width: 500px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 4; /* hiển thị tối đa 4 dòng */
+  -webkit-box-orient: vertical;
+}
